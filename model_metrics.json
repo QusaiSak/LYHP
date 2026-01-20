@@ -1,0 +1,130 @@
+{
+  "overall": {
+    "accuracy": 0.9439176921525116,
+    "macro_precision": 0.8665700540470099,
+    "macro_recall": 0.8101964165856311,
+    "macro_f1": 0.8333314993974982,
+    "weighted_precision": 0.9398719770164718,
+    "weighted_recall": 0.9439176921525116,
+    "weighted_f1": 0.9409545092698635
+  },
+  "per_class": {
+    "hate_speech": {
+      "precision": 0.6995192307692307,
+      "recall": 0.5087412587412588,
+      "f1": 0.5890688259109311,
+      "support": 572
+    },
+    "offensive_language": {
+      "precision": 0.9570771589167093,
+      "recall": 0.9759020450696887,
+      "f1": 0.9663979361496291,
+      "support": 7677
+    },
+    "neither": {
+      "precision": 0.9431137724550899,
+      "recall": 0.9459459459459459,
+      "f1": 0.9445277361319341,
+      "support": 1665
+    }
+  },
+  "confusion_matrix": [
+    [
+      291,
+      256,
+      25
+    ],
+    [
+      115,
+      7492,
+      70
+    ],
+    [
+      10,
+      80,
+      1575
+    ]
+  ],
+  "inference": {
+    "avg_time_ms": 0.6190203466723042,
+    "total_samples": 9914
+  },
+  "confidence": {
+    "correct_predictions": 0.873306393623352,
+    "incorrect_predictions": 0.70219486951828
+  },
+  "subtle_detection": {
+    "accuracy": 1.0,
+    "results": [
+      {
+        "text": "i dont like you",
+        "expected": 1,
+        "predicted": 1,
+        "confidence": 0.7810495495796204,
+        "correct": true
+      },
+      {
+        "text": "i don't like you",
+        "expected": 1,
+        "predicted": 1,
+        "confidence": 0.6997888088226318,
+        "correct": true
+      },
+      {
+        "text": "you are annoying",
+        "expected": 1,
+        "predicted": 1,
+        "confidence": 0.8394129872322083,
+        "correct": true
+      },
+      {
+        "text": "shut up",
+        "expected": 1,
+        "predicted": 1,
+        "confidence": 0.7887932062149048,
+        "correct": true
+      },
+      {
+        "text": "go away",
+        "expected": 1,
+        "predicted": 1,
+        "confidence": 0.6847047805786133,
+        "correct": true
+      },
+      {
+        "text": "you're stupid",
+        "expected": 1,
+        "predicted": 1,
+        "confidence": 0.7769781351089478,
+        "correct": true
+      },
+      {
+        "text": "hello how are you",
+        "expected": 2,
+        "predicted": 2,
+        "confidence": 0.8821616172790527,
+        "correct": true
+      },
+      {
+        "text": "have a nice day",
+        "expected": 2,
+        "predicted": 2,
+        "confidence": 0.921625554561615,
+        "correct": true
+      },
+      {
+        "text": "thanks for helping",
+        "expected": 2,
+        "predicted": 2,
+        "confidence": 0.8315894603729248,
+        "correct": true
+      }
+    ]
+  },
+  "validation_size": 9914,
+  "class_distribution": {
+    "1": 19190,
+    "2": 4163,
+    "0": 1430
+  }
+}
